@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sell an Item</title>
+    <style>
+        /* --- GENERAL BODY STYLES (RETAINED) --- */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* --- HEADER STYLES (MODIFIED TO MATCH BUTTON LOOK) --- */
+        .header {
+            background-color: #363640;
+            color: white;
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between; /* Pushes links to the right */
+            align-items: center;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 1.5em; 
+            font-weight: normal; 
+        }
+        .header-nav {
+            display: flex;
+            gap: 5px; 
+        }
+        .header a {
+            text-decoration: none;
+        }
+        .header button {
+            background-color: #2E88FF;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 14px;
+            margin: 0;
+            cursor: pointer;
+            border-radius: 4px;
+            transition: background-color 0.3s ease;
+        }
+        .header button:hover {
+            background-color: #1e79cf;
+        }
+        .header button.logout {
+            background-color: #f15b3c;
+        }
+        .header button.logout:hover {
+            background-color: #d14930;
+        }
+        .header button h3 {
+            margin: 0;
+            font-size: 1em;
+            font-weight: normal;
+        }
+        /* --- END HEADER STYLES --- */
+        
+        /* --- CONTENT STYLES (RETAINED) --- */
+        .content {
+            padding: 30px;
+            max-width: 600px;
+            margin: auto;
+            background: white;
+            margin-top: 40px;
+            border-radius: 8px;
+        }
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+        input[type="text"],
+        input[type="number"],
+        input[type="datetime-local"],
+        textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+        button[type="submit"] {
+            margin-top: 20px;
+            background-color: #2E88FF;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+        button[type="submit"]:hover {
+            background-color: #1e79cf;
+        }
+        a {
+            color: #007bff;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Sell an Item</h1>
+        <div class="header-nav">
+            <a href="https://blue.cs.sonoma.edu/~computerscientists/cgi-bin/all_items.cgi">
+                <button><h3>All Auctions / Bid</h3></button>
+            </a>
+            <a href="https://blue.cs.sonoma.edu/~computerscientists/add_item.html">
+                <button><h3>Sell Item / Start Auction</h3></button>
+            </a>
+            <a href="https://blue.cs.sonoma.edu/~computerscientists/cgi-bin/your_items.cgi">
+                <button><h3>My Listings</h3></button>
+            </a>
+            <a href="https://blue.cs.sonoma.edu/~computerscientists/index.html">
+                <button class="logout"><h3>Logout</h3></button>
+            </a>
+        </div>
+    </div>
+    <div class="content">
+        <form action="cgi-bin/add_item.cgi" method="post">
+            <label for="item_name">Item Name:</label>
+            <input type="text" id="item_name" name="item_name" required>
+            <label for="description">Description:</label>
+            <textarea id="description" name="description" rows="4" required></textarea>
+            <label for="starting_bid">Starting Bid ($):</label>
+            <input type="number" id="starting_bid" name="starting_bid" step="0.01" min="0" required>
+            <label for="start_time">Auction Start Date and Time:</label>
+            <input type="datetime-local" id="start_time" name="start_time" required>
+            <button type="submit">Create Auction</button>
+        </form>
+    </div>
+</body>
+</html>

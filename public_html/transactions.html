@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bidding Website</title>
+
+  <style>
+    /* ====== Page Layout & Typography ====== */
+    body {
+  margin: 0;
+  background: #f4f4f4;
+  font-family: "Lucida Console", "Courier New", monospace;
+  display: block; 
+    }
+
+    main {
+  min-height: calc(100vh - 100px); 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+    /* ====== Form Container ====== */
+    form {
+      background-color: rgba(255, 255, 255, 0.3);
+  	  backdrop-filter: blur(8px);
+      padding: 100px;
+      border-radius: 30px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      width: 70%;
+      max-width: 450px;
+      box-sizing: border-box;
+      text-align: center;
+    }
+
+    /* ====== Button Base Styles ====== */
+    .button,
+    .button2,
+    .button3,
+    .button4 {
+      display: inline-flex;
+      align-items: center;  
+      height: 50px;
+      padding: 0;
+      border: none;
+      outline: none;
+      border-radius: 5px;
+      overflow: hidden;
+      font-family: "Lucida Console", "Courier New", monospace;
+      font-size: 16px;
+      font-weight: 500;
+      cursor: pointer;
+      margin: 6px;          
+    }
+
+    /* ====== Button Color Variants ====== */
+    /* Green: Selling */
+    .button        { background: #009578; }
+    .button:hover  { background: #008168; }
+    .button:active { background: #006e58; }
+
+    /* Blue: Purchases */
+    .button2        { background: #06AFFE; }
+    .button2:hover  { background: #04A4F0; }
+    .button2:active { background: #0092D7; }
+
+    /* Yellow: Current Bids */
+    .button3        { background: #EDCE56; }
+    .button3:hover  { background: #E3C752; }
+    .button3:active { background: #D1B850; }
+
+    /* Red: Didn't Win */
+    .button4        { background: #FE0707; }
+    .button4:hover  { background: #E30202; }
+    .button4:active { background: #C90303; }
+
+    /* ====== Button Content (text + icon) ====== */
+    .button__text,
+    .button__icon {
+      display: inline-flex;
+      align-items: center;
+      height: 100%;
+      padding: 0 24px;
+      color: #fff;
+      margin: 10px 1px;
+    }
+
+    .button__icon {
+      font-size: 1.5em;
+      background: rgba(0,0,0,0.08); /* subtle contrast strip for icon */
+    }
+
+  </style>
+</head>
+<body>
+  <main>
+  	<form action="/cgi-bin/register.py" method="POST" aria-label="Main options">
+    <b>Select an option.</b>
+    <hr>  
+
+    <!-- Selling -->
+      <a href="selling.html"><button type="button" class="button" aria-label="Selling">
+      <span class="button__text">Selling</span>
+      <span class="button__icon" aria-hidden="true">
+        <ion-icon name="pricetags-outline"></ion-icon>
+      </span>
+    </button></a>
+
+    <!-- Purchases -->
+  <a href="purchases.html"> <button type="button" class="button2" aria-label="Purchases">
+      <span class="button__text">Purchases</span>
+      <span class="button__icon" aria-hidden="true">
+        <ion-icon name="bag-check-outline"></ion-icon>
+      </span>
+    </button></a>
+
+    <!-- Current Bids -->
+      <a href="currentbids.html"><button type="button" class="button3" aria-label="Current Bids">
+      <span class="button__text">Current Bids</span>
+      <span class="button__icon" aria-hidden="true">
+        <ion-icon name="bag-handle-outline"></ion-icon>
+      </span>
+    </button></a>    
+
+    <!-- Didn't Win -->
+      <a href="didntwin.html"><button type="button" class="button4" aria-label="Didn’t Win">
+      <span class="button__text">Didn't Win</span>
+      <span class="button__icon" aria-hidden="true">
+        <ion-icon name="sad-outline"></ion-icon>
+      </span>
+    </button></a>
+  </form>
+  </main>
+
+  <!-- Ionicons (kept identical to preserve behavior) -->
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+</html>
+

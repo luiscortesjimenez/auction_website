@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Auction Platform</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .container {
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            width: 90%;
+            max-width: 500px;
+            box-sizing: border-box;
+            text-align: center;
+        }
+
+        h1 {
+            color: #363640;
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        .button-group {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        button {
+            background-color: #2E88FF;
+            color: white;
+            padding: 14px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            width: 100%;
+            font-size: 16px;
+            transition: background-color 0.3s;
+        }
+
+        button:hover {
+            background-color: #1e79cf;
+        }
+
+        button.secondary {
+            background-color: #007bff;
+        }
+
+        button.secondary:hover {
+            background-color: #0056b3;
+        }
+
+        hr {
+            margin: 30px 0;
+            border: none;
+            border-top: 1px solid #ccc;
+        }
+
+        .info-section {
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid #ccc;
+            font-size: 14px;
+            color: #666;
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="container">
+        <h1>Online Auction Platform</h1>
+        <p>Welcome! Browse auctions, place bids, and sell your items.</p>
+
+        <div class="button-group">
+            <a href="cgi-bin/all_items.cgi">
+                <button>View All Auctions</button>
+            </a>
+
+            <a href="login.html">
+                <button class="secondary">Login</button>
+            </a>
+
+            <a href="register.html">
+                <button class="secondary">Register</button>
+            </a>
+        </div>
+
+        <div class="info-section">
+            <p><strong>New here?</strong> Register an account to start bidding or selling items.</p>
+            <p><strong>Already a member?</strong> Login to access your account and manage your auctions.</p>
+        </div>
+    </div>
+</body>
+
+</html>
+

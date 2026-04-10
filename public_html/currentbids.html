@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Active Bids</title>
+
+    <style>
+        /* ====== Page Layout & Typography ====== */
+        body {
+            margin: 0;
+            background: #f4f4f4;
+            font-family: "Lucida Console", "Courier New", monospace;
+            display: block;
+        }
+
+        main {
+            min-height: calc(100vh - 100px);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* ====== Form Container (Used as Card) ====== */
+        .card-container {
+            background-color: rgba(255, 255, 255, 0.3);
+            backdrop-filter: blur(8px);
+            padding: 40px;
+            /* Reduced padding for content pages */
+            border-radius: 30px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            width: 90%;
+            max-width: 600px;
+            /* Increased max width for content */
+            box-sizing: border-box;
+            text-align: center;
+            min-height: 400px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .card-header {
+            font-size: 24px;
+            font-weight: bold;
+            color: #EDCE56;
+            /* Yellow theme color */
+            margin-bottom: 20px;
+        }
+
+        .card-content {
+            text-align: left;
+            padding: 0 20px;
+            flex-grow: 1;
+            width: 100%;
+            color: #333;
+        }
+
+        /* ====== Button Base Styles ====== */
+        .button,
+        .button2,
+        .button3,
+        .button4 {
+            display: inline-flex;
+            align-items: center;
+            height: 50px;
+            padding: 0;
+            border: none;
+            outline: none;
+            border-radius: 5px;
+            overflow: hidden;
+            font-family: "Lucida Console", "Courier New", monospace;
+            font-size: 16px;
+            font-weight: 500;
+            cursor: pointer;
+            margin: 6px;
+        }
+
+        /* ====== Button Color Variants ====== */
+        /* Green: Selling */
+        .button {
+            background: #009578;
+        }
+
+        .button:hover {
+            background: #008168;
+        }
+
+        .button:active {
+            background: #006e58;
+        }
+
+        /* Blue: Purchases */
+        .button2 {
+            background: #06AFFE;
+        }
+
+        .button2:hover {
+            background: #04A4F0;
+        }
+
+        .button2:active {
+            background: #0092D7;
+        }
+
+        /* Yellow: Current Bids */
+        .button3 {
+            background: #EDCE56;
+        }
+
+        .button3:hover {
+            background: #E3C752;
+        }
+
+        .button3:active {
+            background: #D1B850;
+        }
+
+        /* Red: Didn't Win */
+        .button4 {
+            background: #FE0707;
+        }
+
+        .button4:hover {
+            background: #E30202;
+        }
+
+        .button4:active {
+            background: #C90303;
+        }
+
+        /* ====== Button Content (text + icon) ====== */
+        .button__text,
+        .button__icon {
+            display: inline-flex;
+            align-items: center;
+            height: 100%;
+            padding: 0 24px;
+            color: #fff;
+            margin: 10px 1px;
+        }
+
+        .button__icon {
+            font-size: 1.5em;
+            background: rgba(0, 0, 0, 0.08);
+            /* subtle contrast strip for icon */
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <div class="card-container" aria-label="Current bids monitoring">
+            <div class="card-header">
+                Current Bids: Monitoring
+                <hr style="border-color: #EDCE56;">
+            </div>
+
+            <div class="card-content">
+                <p>This section allows you to actively monitor all items you have placed bids on.</p>
+                <p><strong>Monitoring tools:</strong></p>
+                <ul>
+                    <li>Real-time status updates (winning, losing, tied).</li>
+                    <li>Time remaining until auction end.</li>
+                    <li>Quick links to increase your bid if you've been outbid.</li>
+                    <li>A history of your past bid amounts on active items.</li>
+                </ul>
+                <p>Keep an eye on the clock—don't miss your chance to win!</p>
+            </div>
+
+            <!-- Go Back Button (Yellow Theme) -->
+            <a href="index.html" style="text-decoration: none;">
+                <button type="button" class="button3" aria-label="Go Back to Main Menu">
+                    <span class="button__text" style="color: #333;">Go Back</span>
+                    <span class="button__icon" aria-hidden="true" style="color: #333;">
+                        <ion-icon name="arrow-back-outline"></ion-icon>
+                    </span>
+                </button>
+            </a>
+        </div>
+    </main>
+
+    <!-- Ionicons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+
+</html>
